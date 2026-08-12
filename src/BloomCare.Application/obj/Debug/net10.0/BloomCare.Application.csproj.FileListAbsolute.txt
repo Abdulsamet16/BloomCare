@@ -1,0 +1,15 @@
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Application\bin\Debug\net10.0\BloomCare.Application.deps.json
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Application\bin\Debug\net10.0\BloomCare.Application.dll
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Application\bin\Debug\net10.0\BloomCare.Application.pdb
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Application\bin\Debug\net10.0\BloomCare.Domain.dll
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Application\bin\Debug\net10.0\BloomCare.Domain.pdb
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Application\obj\Debug\net10.0\BloomCare.Application.csproj.AssemblyReference.cache
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Application\obj\Debug\net10.0\BloomCare.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Application\obj\Debug\net10.0\BloomCare.Application.AssemblyInfoInputs.cache
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Application\obj\Debug\net10.0\BloomCare.Application.AssemblyInfo.cs
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Application\obj\Debug\net10.0\BloomCare.Application.csproj.CoreCompileInputs.cache
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Application\obj\Debug\net10.0\BloomCar.42251605.Up2Date
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Application\obj\Debug\net10.0\BloomCare.Application.dll
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Application\obj\Debug\net10.0\refint\BloomCare.Application.dll
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Application\obj\Debug\net10.0\BloomCare.Application.pdb
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Application\obj\Debug\net10.0\ref\BloomCare.Application.dll

@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BloomCare.API/BloomCare.API.csproj" />
+    <Project Path="src/BloomCare.Application/BloomCare.Application.csproj" />
+    <Project Path="src/BloomCare.Domain/BloomCare.Domain.csproj" />
+    <Project Path="src/BloomCare.Infrastructure/BloomCare.Infrastructure.csproj" />
+  </Folder>
+</Solution>

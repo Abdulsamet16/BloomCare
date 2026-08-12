@@ -1,0 +1,6 @@
+@BloomCare.API_HostAddress = http://localhost:5014
+
+GET {{BloomCare.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

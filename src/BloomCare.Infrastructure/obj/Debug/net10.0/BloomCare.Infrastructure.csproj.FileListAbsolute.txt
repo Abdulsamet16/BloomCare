@@ -1,0 +1,17 @@
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Infrastructure\bin\Debug\net10.0\BloomCare.Infrastructure.deps.json
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Infrastructure\bin\Debug\net10.0\BloomCare.Infrastructure.dll
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Infrastructure\bin\Debug\net10.0\BloomCare.Infrastructure.pdb
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Infrastructure\bin\Debug\net10.0\BloomCare.Application.dll
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Infrastructure\bin\Debug\net10.0\BloomCare.Domain.dll
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Infrastructure\bin\Debug\net10.0\BloomCare.Application.pdb
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Infrastructure\bin\Debug\net10.0\BloomCare.Domain.pdb
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Infrastructure\obj\Debug\net10.0\BloomCare.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Infrastructure\obj\Debug\net10.0\BloomCare.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Infrastructure\obj\Debug\net10.0\BloomCare.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Infrastructure\obj\Debug\net10.0\BloomCare.Infrastructure.AssemblyInfo.cs
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Infrastructure\obj\Debug\net10.0\BloomCare.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Infrastructure\obj\Debug\net10.0\BloomCar.EEC7BD5E.Up2Date
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Infrastructure\obj\Debug\net10.0\BloomCare.Infrastructure.dll
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Infrastructure\obj\Debug\net10.0\refint\BloomCare.Infrastructure.dll
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Infrastructure\obj\Debug\net10.0\BloomCare.Infrastructure.pdb
+C:\Users\bilis\OneDrive\Desktop\takip\src\BloomCare.Infrastructure\obj\Debug\net10.0\ref\BloomCare.Infrastructure.dll
